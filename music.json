@@ -54,13 +54,13 @@
           "SongName": "Bintang 5",
           "SoundIds": ["rbxassetid://132394201491626"],
           "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 1
+          "PlaybackSpeed": 0.5
         },
         {
           "SongName": "Party 4 u",
           "SoundIds": ["rbxassetid://95491755057316"],
           "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 1
+          "PlaybackSpeed": 0.5
         }
       ]
     }
