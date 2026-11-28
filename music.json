@@ -1,1 +1,44 @@
-
+{
+  "collections": [
+    {
+      "name": "DJ 1",
+      "tracks": [
+        {
+          "SongName": "PLYBOY",
+          "SoundIds": ["rbxassetid://76482590100434"],
+          "ImageId": "rbxassetid://137744010178598",
+          "PlaybackSpeed": 0.5
+        },
+                {
+          "SongName": "Boyfriend - Ariana Grande",
+          "SoundIds": ["rbxassetid://76482590100434"],
+          "ImageId": "rbxassetid://101825670456443",
+          "PlaybackSpeed": 0.4
+        },
+                {
+          "SongName": "MMG",
+          "SoundIds": ["rbxassetid://76482590100434"],
+          "ImageId": "rbxassetid://106712742474046",
+          "PlaybackSpeed": 0.5
+        },
+                        {
+          "SongName": "Geleng Geleng - Naykilla",
+          "SoundIds": ["rbxassetid://76482590100434"],
+          "ImageId": "rbxassetid://99311061778941",
+          "PlaybackSpeed": 0.5
+        }
+      ]
+    },
+    {
+      "name": "MUSIC 1",
+      "tracks": [
+        {
+          "SongName": "MBAK BILLIE",
+          "SoundIds": ["rbxassetid://108535886738077"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 1
+        }
+      ]
+    }
+  ]
+}
