@@ -21,9 +21,15 @@
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
         },
-          {
+        {
           "SongName": "MMG",
           "SoundIds": ["rbxassetid://106712742474046"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "MMG",
+          "SoundIds": ["rbxassetid://136675128529319"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
