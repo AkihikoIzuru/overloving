@@ -5,26 +5,26 @@
       "tracks": [
         {
           "SongName": "PLYBOY",
-          "SoundIds": ["rbxassetid://76482590100434"],
-          "ImageId": "rbxassetid://137744010178598",
+          "SoundIds": ["rbxassetid://137744010178598"],
+          "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
                 {
           "SongName": "Boyfriend - Ariana Grande",
-          "SoundIds": ["rbxassetid://76482590100434"],
-          "ImageId": "rbxassetid://101825670456443",
+          "SoundIds": ["rbxassetid://106712742474046"],
+          "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
         },
                 {
           "SongName": "MMG",
           "SoundIds": ["rbxassetid://76482590100434"],
-          "ImageId": "rbxassetid://106712742474046",
+          "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
                         {
           "SongName": "Geleng Geleng - Naykilla",
           "SoundIds": ["rbxassetid://76482590100434"],
-          "ImageId": "rbxassetid://99311061778941",
+          "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         }
       ]
