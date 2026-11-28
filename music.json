@@ -51,8 +51,8 @@
           "PlaybackSpeed": 1
         },
         {
-          "SongName": "Bintang 5",
-          "SoundIds": ["rbxassetid://132394201491626"],
+          "SongName": "Test",
+          "SoundIds": ["rbxassetid://97612189248819"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
