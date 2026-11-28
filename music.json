@@ -9,21 +9,27 @@
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
-                {
+         {
           "SongName": "Boyfriend - Ariana Grande",
-          "SoundIds": ["rbxassetid://106712742474046"],
+          "SoundIds": ["rbxassetid://132352669128149"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
         },
-                {
+        {
+          "SongName": "One of The Girl - Ariana Grande",
+          "SoundIds": ["rbxassetid://101825670456443"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+          {
           "SongName": "MMG",
           "SoundIds": ["rbxassetid://106712742474046"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
-                        {
+          {
           "SongName": "Geleng Geleng - Naykilla",
-          "SoundIds": ["rbxassetid://76482590100434"],
+          "SoundIds": ["rbxassetid://99311061778941"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         }
