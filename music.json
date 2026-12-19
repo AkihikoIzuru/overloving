@@ -91,6 +91,18 @@
           "SoundIds": ["rbxassetid://125006748403770"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "H2H - RUDE!",
+          "SoundIds": ["rbxassetid://120395521064350"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.333
+        },
+        {
+          "SongName": "H2H - STYLE",
+          "SoundIds": ["rbxassetid://76599479540595"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.333
         }
       ]
     }
