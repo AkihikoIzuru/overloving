@@ -26,6 +26,12 @@
           "SoundIds": ["rbxassetid://99311061778941"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "ON THE FLOOR (WELDA & ALPILANGGA. EDIT)",
+          "SoundIds": ["rbxassetid://93317901070027"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
         }
       ]
     },
