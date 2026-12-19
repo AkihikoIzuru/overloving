@@ -57,10 +57,16 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Kelompok Pemuja Koplo - singkong dan keju (feat. Rycko Ria & Fizzabella) [TTL]",
+          "SongName": "Kelompok Pemuja Koplo - Singkong & Keju EDIT",
           "SoundIds": ["rbxassetid://77615211538658"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "MALAM PAGI - SIR V EDIT",
+          "SoundIds": ["rbxassetid://125006748403770"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
         }
       ]
     }
