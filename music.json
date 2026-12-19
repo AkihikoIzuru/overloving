@@ -38,6 +38,12 @@
           "SoundIds": ["rbxassetid://102196603996542"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "One Of The Girls (hbrp Edit) MSTRD FINAL",
+          "SoundIds": ["rbxassetid://127788521165499"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
         }
       ]
     },
