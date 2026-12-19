@@ -28,20 +28,26 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "ON THE FLOOR (WELDA & ALPILANGGA. EDIT)",
+          "SongName": "ON THE FLOOR EDIT",
           "SoundIds": ["rbxassetid://93317901070027"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
         },
         {
-          "SongName": "Zaskia Gotik - Bang Jono (LZRD, ILY Edit)",
+          "SongName": "Zaskia Gotik - Bang Jono EDIT",
           "SoundIds": ["rbxassetid://102196603996542"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
         },
         {
-          "SongName": "One Of The Girls (hbrp Edit) MSTRD FINAL",
+          "SongName": "One Of The Girls EDIT",
           "SoundIds": ["rbxassetid://127788521165499"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "Body Pata Pata - Thailand Edit",
+          "SoundIds": ["rbxassetid://127547833168432"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
         }
