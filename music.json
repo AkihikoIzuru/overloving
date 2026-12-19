@@ -67,6 +67,12 @@
           "SoundIds": ["rbxassetid://123901621801067"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "ALLMO$T - Boyfriend",
+          "SoundIds": ["rbxassetid://106003969418048"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
         }
       ]
     }
