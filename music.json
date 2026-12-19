@@ -32,6 +32,12 @@
           "SoundIds": ["rbxassetid://93317901070027"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "Zaskia Gotik - Bang Jono (LZRD, ILY Edit)",
+          "SoundIds": ["rbxassetid://102196603996542"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
         }
       ]
     },
