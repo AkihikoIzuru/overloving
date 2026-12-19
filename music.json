@@ -50,6 +50,48 @@
           "SoundIds": ["rbxassetid://127547833168432"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "THAT'S WHAT I LIKE",
+          "SoundIds": ["rbxassetid://107536336940488"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "WAITING FOR LOVE",
+          "SoundIds": ["rbxassetid://95854579359851"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "SWEET BUT PSYCHO",
+          "SoundIds": ["rbxassetid://71356182239790"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "FODE PRA JEANS",
+          "SoundIds": ["rbxassetid://122487264184342"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "The Fate Of Ophelia",
+          "SoundIds": ["rbxassetid://117710378883908"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "The One That Got Away",
+          "SoundIds": ["rbxassetid://108970606713331"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "Runaway (U & I)",
+          "SoundIds": ["rbxassetid://91723279268087"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
         }
       ]
     },
@@ -95,12 +137,6 @@
         {
           "SongName": "H2H - RUDE!",
           "SoundIds": ["rbxassetid://120395521064350"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.333
-        },
-        {
-          "SongName": "H2H - STYLE",
-          "SoundIds": ["rbxassetid://76599479540595"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.333
         },
