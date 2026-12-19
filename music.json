@@ -16,20 +16,8 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "One of The Girl - Ariana Grande",
-          "SoundIds": ["rbxassetid://101825670456443"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.4
-        },
-        {
           "SongName": "MMG",
           "SoundIds": ["rbxassetid://106712742474046"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Style - H2H",
-          "SoundIds": ["rbxassetid://136675128529319"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
@@ -44,18 +32,6 @@
     {
       "name": "MUSIC 1",
       "tracks": [
-        {
-          "SongName": "MBAK BILLIE",
-          "SoundIds": ["rbxassetid://134087355087688"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 1
-        },
-        {
-          "SongName": "Test",
-          "SoundIds": ["rbxassetid://97612189248819"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
         {
           "SongName": "Party 4 u",
           "SoundIds": ["rbxassetid://95491755057316"],
@@ -73,6 +49,12 @@
           "SoundIds": ["rbxassetid://106003969418048"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "Angelbert Rap - Kutukan Mantan",
+          "SoundIds": ["rbxassetid://101066413506349"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
         }
       ]
     }
