@@ -98,6 +98,12 @@
           "SoundIds": ["rbxassetid://87550322188694"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "DICARI ONTY ONTY EDIT",
+          "SoundIds": ["rbxassetid://139716432304060"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
         }
       ]
     },
