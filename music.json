@@ -92,6 +92,12 @@
           "SoundIds": ["rbxassetid://91723279268087"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "JEALOUS EDIT",
+          "SoundIds": ["rbxassetid://87550322188694"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
         }
       ]
     },
