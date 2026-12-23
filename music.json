@@ -104,6 +104,54 @@
           "SoundIds": ["rbxassetid://93308059791142"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "Magic In The Air EDIT",
+          "SoundIds": ["rbxassetid://101226959155859"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "OUTSIDE EDIT",
+          "SoundIds": ["rbxassetid://121822171258370"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "No Money EDIT",
+          "SoundIds": ["rbxassetid://89970431226353"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "Die Young EDIT",
+          "SoundIds": ["rbxassetid://86381399104789"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "Chrystal, Notion EDIT",
+          "SoundIds": ["rbxassetid://95241212330272"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "TILL IT HURTSEDIT",
+          "SoundIds": ["rbxassetid://96494698959327"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "LOCKED OUT OF HEAVEN EDIT",
+          "SoundIds": ["rbxassetid://137856510330145"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "ONTY ONTY EDIT",
+          "SoundIds": ["rbxassetid://134053193834892"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
         }
       ]
     },
