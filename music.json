@@ -16,18 +16,6 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "MMG",
-          "SoundIds": ["rbxassetid://106712742474046"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Geleng Geleng - Naykilla",
-          "SoundIds": ["rbxassetid://99311061778941"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
           "SongName": "ON THE FLOOR EDIT",
           "SoundIds": ["rbxassetid://93317901070027"],
           "ImageId": "rbxassetid://109471366125",
@@ -66,12 +54,6 @@
         {
           "SongName": "SWEET BUT PSYCHO",
           "SoundIds": ["rbxassetid://71356182239790"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.4
-        },
-        {
-          "SongName": "FODE PRA JEANS",
-          "SoundIds": ["rbxassetid://122487264184342"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
         },
@@ -185,12 +167,6 @@
         {
           "SongName": "Party 4 u",
           "SoundIds": ["rbxassetid://95491755057316"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "All Night",
-          "SoundIds": ["rbxassetid://123901621801067"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
