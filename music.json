@@ -152,6 +152,12 @@
           "SoundIds": ["rbxassetid://110524884089209"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "LAUT KIDUL BB [ ALFI FVNKY ]",
+          "SoundIds": ["rbxassetid://130148597762851"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
         }
       ]
     },
