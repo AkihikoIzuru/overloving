@@ -158,6 +158,12 @@
           "SoundIds": ["rbxassetid://130148597762851"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "NEGORO ANGIN BB",
+          "SoundIds": ["rbxassetid://87452229062171"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
         }
       ]
     },
