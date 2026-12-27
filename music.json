@@ -164,6 +164,18 @@
           "SoundIds": ["rbxassetid://87452229062171"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "POK ANI ANI BLB EDIT",
+          "SoundIds": ["rbxassetid://117902272508889"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "GREAT EXPECTATION BLB EDIT",
+          "SoundIds": ["rbxassetid://88380370396532"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
         }
       ]
     },
