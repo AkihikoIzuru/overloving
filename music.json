@@ -1037,6 +1037,167 @@
           "PlaybackSpeed": 0.5
         }
       ]
+    },
+    {
+      "name": "AFRO HOUSE",
+      "tracks": [
+        {
+          "SongName": "Anugerah Terindah AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://99931939728788"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Tak Sedalam Ini AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://138936262878773"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Mutiara AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://98972756477545"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Atas Nama Cinta AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://118327904921649"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ayat-Ayat Cinta AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://118974787969872"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Mangu AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://75768795427068"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Bunga di Tepi Jalan AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://75505919479093"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Main Main AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://123930934600231"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Terbelah Jadi Dua AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://82767207864503"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Khayalan AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://107628417288260"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Tak Lagi Sama AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://129840363628296"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sandiwara Cinta AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://110773314495595"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Bersenja Gurau AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://87332862450768"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Dan AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://125880078661660"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Bila Kau Tak Disampingku AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://81808107878690"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Separuh Nafas AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://76316168539141"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Gasiang Tangkurak AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://137666145049395"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Malang Denai Bamimpi AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://130613937284260"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Dari Mata AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://114318469781847"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Apa Mungkin AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://125316735501160"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ratok Pasaman AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://136178010943177"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Tiba-Tiba Cinta Datang AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://120636784666568"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sialan AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://101535072047638"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Aku Dah Lupa AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://91499514882290"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "CHRISYE AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://81744951389515"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Pica Pica AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://90200677803688"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        }
+      ]
     }
   ]
 }
