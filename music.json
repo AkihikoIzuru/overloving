@@ -87,12 +87,6 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Penyangkalan BLB EDIT",
-          "SoundIds": ["rbxassetid://84137609474126"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
           "SongName": "Untungnya BLB EDIT",
           "SoundIds": ["rbxassetid://108280796171831"],
           "ImageId": "rbxassetid://109471366125",
