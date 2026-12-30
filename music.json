@@ -212,6 +212,137 @@
           "PlaybackSpeed": 0.4
         }
       ]
+    },
+    {
+      "name": "EDM",
+      "tracks": [
+        {
+          "SongName": "Cinta Terbaik EDM EDIT",
+          "SoundIds": ["rbxassetid://101669419842114"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kata Mereka Ini Berlebihan EDM EDIT",
+          "SoundIds": ["rbxassetid://71484491094687"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Untungnya EDM EDIT",
+          "SoundIds": ["rbxassetid://104651044559484"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Bertaut EDM EDIT",
+          "SoundIds": ["rbxassetid://84692023339530"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Di Akhir Perang EDM EDIT",
+          "SoundIds": ["rbxassetid://100311190785149"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Delulu EDM EDIT",
+          "SoundIds": ["rbxassetid://96467703154302"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ada Titik-Titik EDM EDIT",
+          "SoundIds": ["rbxassetid://103283905347508"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Naik Delman EDM EDIT",
+          "SoundIds": ["rbxassetid://122177295168230"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sisa Rasa EDM EDIT",
+          "SoundIds": ["rbxassetid://130475340301416"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Cincin EDM EDIT",
+          "SoundIds": ["rbxassetid://75018087465177"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sedia Aku Sebelum Hujan EDM EDIT",
+          "SoundIds": ["rbxassetid://130153112886912"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "The Tormented EDM EDIT",
+          "SoundIds": ["rbxassetid://102464234202497"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Secukupnya EDM EDIT",
+          "SoundIds": ["rbxassetid://83878355195898"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Terlatih Patah Hati EDM EDIT",
+          "SoundIds": ["rbxassetid://125551741546319"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Waktu yang Salah EDM EDIT",
+          "SoundIds": ["rbxassetid://137237416035707"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Serana EDM EDIT",
+          "SoundIds": ["rbxassetid://124657520883300"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ada Titik-Titik EDM EDIT 2",
+          "SoundIds": ["rbxassetid://133649215475033"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Galado Kampuang Jo Nagari EDM EDIT",
+          "SoundIds": ["rbxassetid://80501263142248"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Zuzuzaza EDM EDIT",
+          "SoundIds": ["rbxassetid://136238019719137"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Gala Bunga Matahari EDM EDIT",
+          "SoundIds": ["rbxassetid://93339122850845"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Leave and Goodbye EDM EDIT",
+          "SoundIds": ["rbxassetid://132432982275349"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        }
+      ]
     }
   ]
 }
