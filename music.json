@@ -1,10 +1,68 @@
 {
   "collections": [
     {
-      "name": "DJ 1",
+      "name": "ORIGINAL",
       "tracks": [
         {
-          "SongName": "PLYBOY",
+          "SongName": "ALLMO$T - Boyfriend",
+          "SoundIds": ["rbxassetid://106003969418048"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.4
+        },
+        {
+          "SongName": "Angelbert Rap - Kutukan Mantan",
+          "SoundIds": ["rbxassetid://101066413506349"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "H2H - RUDE!",
+          "SoundIds": ["rbxassetid://120395521064350"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.333
+        },
+        {
+          "SongName": "BABY - JUSTIN",
+          "SoundIds": ["rbxassetid://74295392930380"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.333
+        }
+      ]
+    },
+    {
+      "name": "INDOBOUNCE",
+      "tracks": [
+        {
+          "SongName": "LAUT KIDUL BB",
+          "SoundIds": ["rbxassetid://130148597762851"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "NEGORO ANGIN BB",
+          "SoundIds": ["rbxassetid://87452229062171"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "POK ANI ANI BLB EDIT",
+          "SoundIds": ["rbxassetid://117902272508889"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "GREAT EXPECTATION BLB EDIT",
+          "SoundIds": ["rbxassetid://88380370396532"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        }
+      ]
+    },
+    {
+      "name": "OTHER REMIX",
+      "tracks": [
+        {
+          "SongName": "PLYBOY EDIT",
           "SoundIds": ["rbxassetid://137744010178598"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
@@ -118,7 +176,7 @@
           "PlaybackSpeed": 0.4
         },
         {
-          "SongName": "TILL IT HURTSEDIT",
+          "SongName": "TILL IT HURTS EDIT",
           "SoundIds": ["rbxassetid://96494698959327"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
@@ -136,49 +194,8 @@
           "PlaybackSpeed": 0.4
         },
         {
-          "SongName": "LAUT KIDUL BB",
-          "SoundIds": ["rbxassetid://130148597762851"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "NEGORO ANGIN BB",
-          "SoundIds": ["rbxassetid://87452229062171"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "POK ANI ANI BLB EDIT",
-          "SoundIds": ["rbxassetid://117902272508889"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "GREAT EXPECTATION BLB EDIT",
-          "SoundIds": ["rbxassetid://88380370396532"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        }
-      ]
-    },
-    {
-      "name": "MUSIC 1",
-      "tracks": [
-        {
-          "SongName": "Party 4 u",
+          "SongName": "Party 4 u EDIT",
           "SoundIds": ["rbxassetid://95491755057316"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "ALLMO$T - Boyfriend",
-          "SoundIds": ["rbxassetid://106003969418048"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.4
-        },
-        {
-          "SongName": "Angelbert Rap - Kutukan Mantan",
-          "SoundIds": ["rbxassetid://101066413506349"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
@@ -193,18 +210,6 @@
           "SoundIds": ["rbxassetid://125006748403770"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.4
-        },
-        {
-          "SongName": "H2H - RUDE!",
-          "SoundIds": ["rbxassetid://120395521064350"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.333
-        },
-        {
-          "SongName": "BABY - JUSTIN",
-          "SoundIds": ["rbxassetid://74295392930380"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.333
         }
       ]
     }
