@@ -643,6 +643,179 @@
           "PlaybackSpeed": 0.5
         }
       ]
+    },
+    {
+      "name": "JERSEY CLUB",
+      "tracks": [
+        {
+          "SongName": "Bergema Sampai Selamanya JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://103951141599608"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Alay JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://108142630908201"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Satu Bulan JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://117419996613248"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Rumah ke Rumah JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://102947211110508"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Rabun Jauh JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://93192480879302"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Manusia Kuat JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://100680648923562"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kota Ini Tak Sama Tanpamu JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://102469165089801"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "27 Bulan Mei JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://103824301807347"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Dalam Diam JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://90380490489199"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Pica Pica JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://95893501140252"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Teruntuk Mia JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://134295630467212"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Body Pata Pata JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://86455597982585"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Baik-Baik Sayang JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://129824639870579"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Jangan Salah Pasangan JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://115165240707539"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Takkan Bisa JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://82221087402658"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Dirimu Yang Dulu x Dilemma JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://93893302381002"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Aishiteru 2 JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://91518493662880"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "It's Only Me JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://70382973733111"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Hargai Aku JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://126289037224708"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kasih Tau Mama JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://119325130911376"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Selalu Ada di Nadimu JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://112315252131018"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Jakarta Hari Ini JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://101590912290312"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Serana JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://71475727438286"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Karena Kamu JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://104560605225739"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ikhlas JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://100686211475157"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sayang JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://86644774754039"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Masing-Masing JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://124784335302394"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Januari JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://134536514495468"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        }
+      ]
     }
   ]
 }
