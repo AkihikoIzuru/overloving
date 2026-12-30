@@ -315,12 +315,6 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Orang Baru Lebe Gacor BLB EDIT",
-          "SoundIds": ["rbxassetid://140120256212568"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
           "SongName": "Ramelia x Angel Love BLB EDIT",
           "SoundIds": ["rbxassetid://123770703389310"],
           "ImageId": "rbxassetid://109471366125",
@@ -375,12 +369,6 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Sugar Daddy BLB EDIT",
-          "SoundIds": ["rbxassetid://102507882346364"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
           "SongName": "The Fate of Ophelia BLB EDIT",
           "SoundIds": ["rbxassetid://82583036068899"],
           "ImageId": "rbxassetid://109471366125",
@@ -389,12 +377,6 @@
         {
           "SongName": "Titanium BLB EDIT",
           "SoundIds": ["rbxassetid://119430643969271"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Un Verano en Nueva York BLB EDIT",
-          "SoundIds": ["rbxassetid://128119407923848"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
@@ -413,12 +395,6 @@
         {
           "SongName": "Where Do We Begin BLB EDIT",
           "SoundIds": ["rbxassetid://105228817198111"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Work BLB EDIT",
-          "SoundIds": ["rbxassetid://112031230546559"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
@@ -467,12 +443,6 @@
         {
           "SongName": "Booty Bounce BLB EDIT",
           "SoundIds": ["rbxassetid://101564329150647"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Crazy Frog BLB EDIT",
-          "SoundIds": ["rbxassetid://80035859541584"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
@@ -593,12 +563,6 @@
         {
           "SongName": "Nackal BLB EDIT",
           "SoundIds": ["rbxassetid://119683473250233"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "New Rules BLB EDIT",
-          "SoundIds": ["rbxassetid://109897378107411"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         }
