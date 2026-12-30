@@ -51,12 +51,6 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Jakarta Hari Ini BLB EDIT",
-          "SoundIds": ["rbxassetid://127546907442970"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
           "SongName": "Boy Band BLB EDIT",
           "SoundIds": ["rbxassetid://140033596713883"],
           "ImageId": "rbxassetid://109471366125",
@@ -215,6 +209,96 @@
         {
           "SongName": "Hakikat Sebuah Cinta BLB EDIT",
           "SoundIds": ["rbxassetid://138982640850162"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "In The End BLB EDIT",
+          "SoundIds": ["rbxassetid://107176368858104"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "I Like Me Better BLB EDIT",
+          "SoundIds": ["rbxassetid://90739455847685"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Barbie Girl BLB EDIT",
+          "SoundIds": ["rbxassetid://100465786194038"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Feel This Moment BLB EDIT",
+          "SoundIds": ["rbxassetid://123601411425294"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Folded BLB EDIT",
+          "SoundIds": ["rbxassetid://85786936854708"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "I'm Good BLB EDIT",
+          "SoundIds": ["rbxassetid://110175931412503"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Drop Dead BLB EDIT",
+          "SoundIds": ["rbxassetid://134049833787370"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "JUMP BLB EDIT",
+          "SoundIds": ["rbxassetid://87412045699725"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Clarity BLB EDIT",
+          "SoundIds": ["rbxassetid://84125907684298"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Heads Will Roll BLB EDIT",
+          "SoundIds": ["rbxassetid://100090649550786"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Aishiteru 2 BLB EDIT",
+          "SoundIds": ["rbxassetid://112423735768639"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Million Stars BLB EDIT",
+          "SoundIds": ["rbxassetid://138675622512390"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Nemen BLB EDIT",
+          "SoundIds": ["rbxassetid://78601353557637"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kartonyono Medot Janji BLB EDIT",
+          "SoundIds": ["rbxassetid://107587947663277"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ropang BLB EDIT",
+          "SoundIds": ["rbxassetid://129084054575023"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         }
@@ -646,6 +730,96 @@
           "SoundIds": ["rbxassetid://71333903443529"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "End of Beginning EDM EDIT",
+          "SoundIds": ["rbxassetid://90626702491326"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Take Me EDM EDIT",
+          "SoundIds": ["rbxassetid://78359267494447"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Gundul Pacul EDM EDIT",
+          "SoundIds": ["rbxassetid://81685685651472"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Negoro Angin EDM EDIT",
+          "SoundIds": ["rbxassetid://84855134850632"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Move Your Body x I Like It EDM EDIT",
+          "SoundIds": ["rbxassetid://124087798042050"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Born To Be Wild EDM EDIT",
+          "SoundIds": ["rbxassetid://105199315334317"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ayang-Ayang EDM EDIT",
+          "SoundIds": ["rbxassetid://132039696693508"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Cublak-Cublak Suweng EDM EDIT",
+          "SoundIds": ["rbxassetid://129541911249729"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "The Emptiness Machine EDM EDIT",
+          "SoundIds": ["rbxassetid://74232844505114"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Lamunan EDM EDIT",
+          "SoundIds": ["rbxassetid://126579685097194"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Cublak-Cublak Suweng EDM EDIT 2",
+          "SoundIds": ["rbxassetid://109778718819142"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Cidro EDM EDIT",
+          "SoundIds": ["rbxassetid://127306569128046"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Do I Wanna Know EDM EDIT",
+          "SoundIds": ["rbxassetid://125278441038220"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Suwe Ora Jamu EDM EDIT",
+          "SoundIds": ["rbxassetid://109902022150174"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Gambang Suling EDM EDIT",
+          "SoundIds": ["rbxassetid://71458511584800"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
         }
       ]
     },
@@ -817,6 +991,240 @@
         {
           "SongName": "Januari JERSEY CLUB EDIT",
           "SoundIds": ["rbxassetid://134536514495468"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Thank U, Next JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://113403702587268"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Just Keep Watching JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://71850111639302"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Lovely JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://112000551861523"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kill Bill JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://108181058777441"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "The One That Got Away JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://95469516825650"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Say Yes To Heaven JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://104936398444063"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Deja Vu JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://115468140014927"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Blue JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://100763155397469"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Illegal JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://78800528857811"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Chihiro JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://93569436504216"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Revolving door JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://140016977973516"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Needy JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://106483475811606"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Saturn JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://126557563735642"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kicau Mania JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://86356229812396"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Dumes JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://75247183080122"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sanes JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://123267118465479"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kartonyono Medot Janji JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://130875648507696"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Tresno Tekan Mati JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://71726357042056"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Nemen JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://138290855857397"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Widodari JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://91690302606523"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ngertenono Ati JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://101658147101971"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kawitaning Sinawang JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://109410577546810"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Lamunan JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://137735354464807"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Lingsir Wengi JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://92704774536967"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Wirang JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://130984644802028"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Satru 2 JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://102283857558632"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sekti JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://87256671910524"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Talining Asmoro JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://98168226810771"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Demi Kowe JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://123264834581205"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kirang JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://88557428341407"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ngertenono Ati JERSEY CLUB EDIT 2",
+          "SoundIds": ["rbxassetid://127644997997714"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kasetyan Jati JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://140485396906099"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Akhire Lungo JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://88476919046923"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Saktenane 2 x Dadi Siji JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://117791345878129"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kelingan Mantan JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://102208728280908"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kisinan 2 x Rasah Bali JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://108339164750545"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Tresno Tekan Mati JERSEY CLUB EDIT 2",
+          "SoundIds": ["rbxassetid://84577685394515"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Piwales Tresno JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://127581257215251"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Tresno Liyane JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://123543660047535"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         }
@@ -1040,6 +1448,90 @@
           "SoundIds": ["rbxassetid://119955757673049"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Dumes AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://128099809824692"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Widodari AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://75197307470015"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sinarengan AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://132819985678653"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Nyekso Batin AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://125088887435004"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Roda Panguripan AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://128101672765996"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "From The Start AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://111742106362234"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Attention AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://78109541911836"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Taste AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://84640655189509"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Best Part AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://94604470681196"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "The Weekend AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://129216989216259"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ditto AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://92384233953861"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "ETA AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://130877169497642"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Peaches AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://112410264268017"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kill Bill AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://94294445387889"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
         }
       ]
     },
@@ -1201,6 +1693,54 @@
           "SoundIds": ["rbxassetid://90200677803688"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sinarengan AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://138792191472695"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Negoro Angin AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://111512769599964"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Birds Of A Feather AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://126171118548666"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "End of Beginning AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://115945692625404"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Espresso AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://97096882478312"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Back To Friends AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://121383841774619"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Babydoll AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://123168081863573"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Chihiro AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://93876616544920"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
         }
       ]
     },
@@ -1238,47 +1778,34 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Dumes AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://128099809824692"],
+          "SongName": "The Fate of Ophelia HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://138453151769028"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Widodari AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://75197307470015"],
+          "SongName": "Camera HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://140530233860951"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Sinarengan AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://132819985678653"],
+          "SongName": "Joanne x Delicious HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://97662276849890"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Nyekso Batin AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://125088887435004"],
+          "SongName": "Die Young HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://107373876074058"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Roda Panguripan AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://128101672765996"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Sinarengan AFRO HOUSE EDIT",
-          "SoundIds": ["rbxassetid://138792191472695"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Negoro Angin AFRO HOUSE EDIT",
-          "SoundIds": ["rbxassetid://111512769599964"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
+        }
+      ]
+    },
+    {
+      "name": "BAILE FUNK",
+      "tracks": [
         {
           "SongName": "Kicau Mania BAILE FUNK EDIT",
           "SoundIds": ["rbxassetid://115507867757721"],
@@ -1286,77 +1813,58 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "End of Beginning EDM EDIT",
-          "SoundIds": ["rbxassetid://90626702491326"],
+          "SongName": "Illegal BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://123092146522617"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "In The End BLB EDIT",
-          "SoundIds": ["rbxassetid://107176368858104"],
+          "SongName": "Stars BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://100213848567732"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "I Like Me Better BLB EDIT",
-          "SoundIds": ["rbxassetid://90739455847685"],
+          "SongName": "ETA BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://96335468073747"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Barbie Girl BLB EDIT",
-          "SoundIds": ["rbxassetid://100465786194038"],
+          "SongName": "Beauty and a Beat BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://131872395885950"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Feel This Moment BLB EDIT",
-          "SoundIds": ["rbxassetid://123601411425294"],
+          "SongName": "Chanel BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://93182291844687"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Folded BLB EDIT",
-          "SoundIds": ["rbxassetid://85786936854708"],
+          "SongName": "Boy's a Liar BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://85629573251001"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "I'm Good BLB EDIT",
-          "SoundIds": ["rbxassetid://110175931412503"],
+          "SongName": "Chanel BAILE FUNK EDIT 2",
+          "SoundIds": ["rbxassetid://113258973943528"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Drop Dead BLB EDIT",
-          "SoundIds": ["rbxassetid://134049833787370"],
+          "SongName": "OMG BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://131182587348307"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Bad BLB EDIT",
-          "SoundIds": ["rbxassetid://90091442007540"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "JUMP BLB EDIT",
-          "SoundIds": ["rbxassetid://87412045699725"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Clarity BLB EDIT",
-          "SoundIds": ["rbxassetid://84125907684298"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Heads Will Roll BLB EDIT",
-          "SoundIds": ["rbxassetid://100090649550786"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
+        }
+      ]
+    },
+    {
+      "name": "UK GARAGE",
+      "tracks": [
         {
           "SongName": "SWIM UKG EDIT",
           "SoundIds": ["rbxassetid://70505094671357"],
@@ -1366,12 +1874,6 @@
         {
           "SongName": "Good 4 U UKG EDIT",
           "SoundIds": ["rbxassetid://122626654648174"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Thinkin Bout You UKG EDIT",
-          "SoundIds": ["rbxassetid://120874865648824"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         },
@@ -1514,12 +2016,6 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Limbo UKG EDIT",
-          "SoundIds": ["rbxassetid://129066826889654"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
           "SongName": "Gameboy UKG EDIT",
           "SoundIds": ["rbxassetid://82999327200115"],
           "ImageId": "rbxassetid://109471366125",
@@ -1568,559 +2064,8 @@
           "PlaybackSpeed": 0.5
         },
         {
-          "SongName": "Thank U, Next JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://113403702587268"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Just Keep Watching JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://71850111639302"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Lovely JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://112000551861523"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Good 4 U JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://92932823593521"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Kill Bill JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://108181058777441"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "The One That Got Away JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://95469516825650"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Say Yes To Heaven JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://104936398444063"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Babydoll JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://117610763879194"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Deja Vu JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://115468140014927"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Blue JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://100763155397469"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Illegal JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://78800528857811"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Chihiro JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://93569436504216"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Revolving door JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://140016977973516"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Needy JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://106483475811606"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Saturn JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://126557563735642"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "From The Start AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://111742106362234"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Attention AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://78109541911836"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Taste AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://84640655189509"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Best Part AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://94604470681196"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "The Weekend AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://129216989216259"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Ditto AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://92384233953861"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "ETA AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://130877169497642"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Peaches AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://112410264268017"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Kill Bill AMAPIANO EDIT",
-          "SoundIds": ["rbxassetid://94294445387889"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Birds Of A Feather AFRO HOUSE EDIT",
-          "SoundIds": ["rbxassetid://126171118548666"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "End of Beginning AFRO HOUSE EDIT",
-          "SoundIds": ["rbxassetid://115945692625404"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Espresso AFRO HOUSE EDIT",
-          "SoundIds": ["rbxassetid://97096882478312"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Back To Friends AFRO HOUSE EDIT",
-          "SoundIds": ["rbxassetid://121383841774619"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Babydoll AFRO HOUSE EDIT",
-          "SoundIds": ["rbxassetid://123168081863573"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Chihiro AFRO HOUSE EDIT",
-          "SoundIds": ["rbxassetid://93876616544920"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Illegal BAILE FUNK EDIT",
-          "SoundIds": ["rbxassetid://123092146522617"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Stars BAILE FUNK EDIT",
-          "SoundIds": ["rbxassetid://100213848567732"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "ETA BAILE FUNK EDIT",
-          "SoundIds": ["rbxassetid://96335468073747"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Beauty and a Beat BAILE FUNK EDIT",
-          "SoundIds": ["rbxassetid://131872395885950"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Chanel BAILE FUNK EDIT",
-          "SoundIds": ["rbxassetid://93182291844687"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Boy's a Liar BAILE FUNK EDIT",
-          "SoundIds": ["rbxassetid://85629573251001"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Chanel BAILE FUNK EDIT 2",
-          "SoundIds": ["rbxassetid://113258973943528"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "OMG BAILE FUNK EDIT",
-          "SoundIds": ["rbxassetid://131182587348307"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Gnarly BAILE FUNK EDIT",
-          "SoundIds": ["rbxassetid://112604924844762"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "The Fate of Ophelia HYPERPOP EDIT",
-          "SoundIds": ["rbxassetid://138453151769028"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Camera HYPERPOP EDIT",
-          "SoundIds": ["rbxassetid://140530233860951"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Joanne x Delicious HYPERPOP EDIT",
-          "SoundIds": ["rbxassetid://97662276849890"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Die Young HYPERPOP EDIT",
-          "SoundIds": ["rbxassetid://107373876074058"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Love Story HYPERPOP EDIT",
-          "SoundIds": ["rbxassetid://122564200295735"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Call Me Maybe HYPERPOP EDIT",
-          "SoundIds": ["rbxassetid://80130649719739"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        }
-      ]
-    },
-    {
-      "name": "Temp",
-      "tracks": [
-        {
-          "SongName": "Take Me EDM EDIT",
-          "SoundIds": ["rbxassetid://78359267494447"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Gundul Pacul EDM EDIT",
-          "SoundIds": ["rbxassetid://81685685651472"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Rehab EDM EDIT",
-          "SoundIds": ["rbxassetid://91414542291376"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Negoro Angin EDM EDIT",
-          "SoundIds": ["rbxassetid://84855134850632"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Move Your Body x I Like It EDM EDIT",
-          "SoundIds": ["rbxassetid://124087798042050"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Born To Be Wild EDM EDIT",
-          "SoundIds": ["rbxassetid://105199315334317"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Ayang-Ayang EDM EDIT",
-          "SoundIds": ["rbxassetid://132039696693508"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Cublak-Cublak Suweng EDM EDIT",
-          "SoundIds": ["rbxassetid://129541911249729"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "The Emptiness Machine EDM EDIT",
-          "SoundIds": ["rbxassetid://74232844505114"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Aishiteru 2 BLB EDIT",
-          "SoundIds": ["rbxassetid://112423735768639"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Lamunan EDM EDIT",
-          "SoundIds": ["rbxassetid://126579685097194"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Cublak-Cublak Suweng EDM EDIT 2",
-          "SoundIds": ["rbxassetid://109778718819142"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
           "SongName": "Kiss and Tell UKG EDIT",
           "SoundIds": ["rbxassetid://88466343414211"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Cidro EDM EDIT",
-          "SoundIds": ["rbxassetid://127306569128046"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Do I Wanna Know EDM EDIT",
-          "SoundIds": ["rbxassetid://125278441038220"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Suwe Ora Jamu EDM EDIT",
-          "SoundIds": ["rbxassetid://109902022150174"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Million Stars BLB EDIT",
-          "SoundIds": ["rbxassetid://138675622512390"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Gambang Suling EDM EDIT",
-          "SoundIds": ["rbxassetid://71458511584800"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Nemen BLB EDIT",
-          "SoundIds": ["rbxassetid://78601353557637"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Kartonyono Medot Janji BLB EDIT",
-          "SoundIds": ["rbxassetid://107587947663277"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Ropang BLB EDIT",
-          "SoundIds": ["rbxassetid://129084054575023"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Kicau Mania JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://86356229812396"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Dumes JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://75247183080122"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Sanes JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://123267118465479"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Kartonyono Medot Janji JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://130875648507696"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Tresno Tekan Mati JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://71726357042056"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Nemen JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://138290855857397"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Widodari JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://91690302606523"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Ngertenono Ati JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://101658147101971"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Kawitaning Sinawang JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://109410577546810"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Lamunan JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://137735354464807"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Lingsir Wengi JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://92704774536967"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Wirang JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://130984644802028"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Satru 2 JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://102283857558632"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Sekti JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://87256671910524"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Talining Asmoro JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://98168226810771"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Demi Kowe JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://123264834581205"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Kirang JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://88557428341407"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Ngertenono Ati JERSEY CLUB EDIT 2",
-          "SoundIds": ["rbxassetid://127644997997714"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Kasetyan Jati JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://140485396906099"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Akhire Lungo JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://88476919046923"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Saktenane 2 x Dadi Siji JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://117791345878129"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Kelingan Mantan JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://102208728280908"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Kisinan 2 x Rasah Bali JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://108339164750545"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Tresno Tekan Mati JERSEY CLUB EDIT 2",
-          "SoundIds": ["rbxassetid://84577685394515"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Piwales Tresno JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://127581257215251"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "Tresno Liyane JERSEY CLUB EDIT",
-          "SoundIds": ["rbxassetid://123543660047535"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         }
