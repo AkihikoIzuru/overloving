@@ -1230,6 +1230,612 @@
           "SoundIds": ["rbxassetid://76722030533846"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "I Knew You Were Trouble HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://126555759048120"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Dumes AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://128099809824692"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Widodari AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://75197307470015"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sinarengan AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://132819985678653"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Nyekso Batin AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://125088887435004"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Roda Panguripan AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://128101672765996"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Sinarengan AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://138792191472695"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Negoro Angin AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://111512769599964"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kicau Mania BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://115507867757721"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "End of Beginning EDM EDIT",
+          "SoundIds": ["rbxassetid://90626702491326"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "In The End BLB EDIT",
+          "SoundIds": ["rbxassetid://107176368858104"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "I Like Me Better BLB EDIT",
+          "SoundIds": ["rbxassetid://90739455847685"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Barbie Girl BLB EDIT",
+          "SoundIds": ["rbxassetid://100465786194038"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Feel This Moment BLB EDIT",
+          "SoundIds": ["rbxassetid://123601411425294"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Folded BLB EDIT",
+          "SoundIds": ["rbxassetid://85786936854708"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "I'm Good BLB EDIT",
+          "SoundIds": ["rbxassetid://110175931412503"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Drop Dead BLB EDIT",
+          "SoundIds": ["rbxassetid://134049833787370"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Bad BLB EDIT",
+          "SoundIds": ["rbxassetid://90091442007540"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "JUMP BLB EDIT",
+          "SoundIds": ["rbxassetid://87412045699725"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Clarity BLB EDIT",
+          "SoundIds": ["rbxassetid://84125907684298"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Heads Will Roll BLB EDIT",
+          "SoundIds": ["rbxassetid://100090649550786"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "SWIM UKG EDIT",
+          "SoundIds": ["rbxassetid://70505094671357"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Good 4 U UKG EDIT",
+          "SoundIds": ["rbxassetid://122626654648174"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Thinkin Bout You UKG EDIT",
+          "SoundIds": ["rbxassetid://120874865648824"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Stupid Song UKG EDIT",
+          "SoundIds": ["rbxassetid://112413767192369"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "The Fate of Ophelia UKG EDIT",
+          "SoundIds": ["rbxassetid://137172775300427"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Amoeba UKG EDIT",
+          "SoundIds": ["rbxassetid://70414527937862"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Gabriela UKG EDIT",
+          "SoundIds": ["rbxassetid://136764682314230"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "I Hate U UKG EDIT",
+          "SoundIds": ["rbxassetid://81391490515367"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ivy UKG EDIT",
+          "SoundIds": ["rbxassetid://88699490220928"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Saturn UKG EDIT",
+          "SoundIds": ["rbxassetid://104716595703796"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Gnarly UKG EDIT",
+          "SoundIds": ["rbxassetid://128458731349791"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ilomilo UKG EDIT",
+          "SoundIds": ["rbxassetid://138063089596372"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Tonight UKG EDIT",
+          "SoundIds": ["rbxassetid://108398122532762"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Lovely UKG EDIT",
+          "SoundIds": ["rbxassetid://138053413206111"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Like That UKG EDIT",
+          "SoundIds": ["rbxassetid://87587462603104"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Deja Vu UKG EDIT",
+          "SoundIds": ["rbxassetid://139711058375335"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Drop Dead UKG EDIT",
+          "SoundIds": ["rbxassetid://74565066104460"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Snooze UKG EDIT",
+          "SoundIds": ["rbxassetid://117230422663043"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Guess UKG EDIT",
+          "SoundIds": ["rbxassetid://96114051966513"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Espresso UKG EDIT",
+          "SoundIds": ["rbxassetid://102052794553892"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Fame is a Gun UKG EDIT",
+          "SoundIds": ["rbxassetid://121225263254175"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "The One That Got Away UKG EDIT",
+          "SoundIds": ["rbxassetid://87883222488308"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Hello UKG EDIT",
+          "SoundIds": ["rbxassetid://111718392777535"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ditto UKG EDIT",
+          "SoundIds": ["rbxassetid://84353012836213"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Chanel UKG EDIT",
+          "SoundIds": ["rbxassetid://136513221095188"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Stateside UKG EDIT",
+          "SoundIds": ["rbxassetid://100146092460255"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Limbo UKG EDIT",
+          "SoundIds": ["rbxassetid://129066826889654"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Gameboy UKG EDIT",
+          "SoundIds": ["rbxassetid://82999327200115"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Back To Friends UKG EDIT",
+          "SoundIds": ["rbxassetid://96538616341758"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Cool With You UKG EDIT",
+          "SoundIds": ["rbxassetid://140200521914511"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "OMG UKG EDIT",
+          "SoundIds": ["rbxassetid://129329428054690"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Luther UKG EDIT",
+          "SoundIds": ["rbxassetid://110649903185732"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Bad Guy UKG EDIT",
+          "SoundIds": ["rbxassetid://134201527650052"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Beauty and a Beat UKG EDIT",
+          "SoundIds": ["rbxassetid://121212218119135"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "What Do I Do UKG EDIT",
+          "SoundIds": ["rbxassetid://80354955516657"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Thank U, Next JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://113403702587268"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Just Keep Watching JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://71850111639302"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Lovely JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://112000551861523"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Good 4 U JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://92932823593521"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kill Bill JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://108181058777441"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "The One That Got Away JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://95469516825650"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Say Yes To Heaven JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://104936398444063"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Babydoll JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://117610763879194"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Deja Vu JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://115468140014927"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Blue JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://100763155397469"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Illegal JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://78800528857811"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Chihiro JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://93569436504216"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Revolving door JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://140016977973516"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Needy JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://106483475811606"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Saturn JERSEY CLUB EDIT",
+          "SoundIds": ["rbxassetid://126557563735642"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "From The Start AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://111742106362234"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Attention AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://78109541911836"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Taste AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://84640655189509"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Best Part AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://94604470681196"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "The Weekend AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://129216989216259"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Ditto AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://92384233953861"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "ETA AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://130877169497642"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Peaches AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://112410264268017"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kill Bill AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://94294445387889"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Birds Of A Feather AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://126171118548666"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "End of Beginning AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://115945692625404"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Espresso AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://97096882478312"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Back To Friends AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://121383841774619"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Babydoll AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://123168081863573"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Chihiro AFRO HOUSE EDIT",
+          "SoundIds": ["rbxassetid://93876616544920"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Illegal BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://123092146522617"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Stars BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://100213848567732"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "ETA BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://96335468073747"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Beauty and a Beat BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://131872395885950"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Chanel BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://93182291844687"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Boy's a Liar BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://85629573251001"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Chanel BAILE FUNK EDIT 2",
+          "SoundIds": ["rbxassetid://113258973943528"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "OMG BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://131182587348307"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Gnarly BAILE FUNK EDIT",
+          "SoundIds": ["rbxassetid://112604924844762"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "The Fate of Ophelia HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://138453151769028"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Camera HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://140530233860951"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Joanne x Delicious HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://97662276849890"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Die Young HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://107373876074058"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Love Story HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://122564200295735"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Call Me Maybe HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://80130649719739"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
         }
       ]
     },
