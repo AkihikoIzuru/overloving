@@ -1198,6 +1198,35 @@
           "PlaybackSpeed": 0.5
         }
       ]
+    },
+    {
+      "name": "HYPERPOP",
+      "tracks": [
+        {
+          "SongName": "Rapsodi HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://108055044400017"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Bagaikan Langit HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://107645374892011"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Entah HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://71480069804901"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Mantra Hujan HYPERPOP EDIT",
+          "SoundIds": ["rbxassetid://76722030533846"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        }
+      ]
     }
   ]
 }
