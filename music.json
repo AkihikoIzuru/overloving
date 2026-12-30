@@ -33,18 +33,6 @@
       "name": "BASSLINE BOUNCE",
       "tracks": [
         {
-          "SongName": "LAUT KIDUL BB",
-          "SoundIds": ["rbxassetid://130148597762851"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
-          "SongName": "NEGORO ANGIN BB",
-          "SoundIds": ["rbxassetid://87452229062171"],
-          "ImageId": "rbxassetid://109471366125",
-          "PlaybackSpeed": 0.5
-        },
-        {
           "SongName": "POK ANI ANI BLB EDIT",
           "SoundIds": ["rbxassetid://117902272508889"],
           "ImageId": "rbxassetid://109471366125",
@@ -227,6 +215,23 @@
         {
           "SongName": "Hakikat Sebuah Cinta BLB EDIT",
           "SoundIds": ["rbxassetid://138982640850162"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        }
+      ]
+    },
+    {
+      "name": "BREAKBEAT",
+      "tracks": [
+        {
+          "SongName": "LAUT KIDUL BB",
+          "SoundIds": ["rbxassetid://130148597762851"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "NEGORO ANGIN BB",
+          "SoundIds": ["rbxassetid://87452229062171"],
           "ImageId": "rbxassetid://109471366125",
           "PlaybackSpeed": 0.5
         }
