@@ -816,6 +816,227 @@
           "PlaybackSpeed": 0.5
         }
       ]
+    },
+    {
+      "name": "AMAPIANO",
+      "tracks": [
+        {
+          "SongName": "Curi Curi Pandang AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://102818048799226"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Cindai AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://80326378996933"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Garam & Madu AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://76567876482183"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Could It Be AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://91872662386041"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Separuh Aku AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://111071948277727"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Mungkin AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://132462714656872"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Kita Usahakan Rumah Itu AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://105452395913566"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Nina AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://81870642977760"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Untuk Perempuan AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://79798140355860"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Gala Bunga Matahari AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://78713757273741"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Putri Iklan AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://113705867829108"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Rayuan Perempuan Gila AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://133060171197064"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Teh Hijau AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://128357079886774"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Anything You Want AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://101356980477451"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Apa Mungkin AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://121348273596576"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Biar Jadi Urusanku AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://103119248860027"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Doa AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://73974917444230"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Remaja AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://116214407771742"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Lampu Kuning AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://139247401340597"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Hahaha AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://73838569613683"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Terlintas AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://128265229463094"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Tampar AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://130989011332072"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Masa Lalu AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://87320383477260"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Akad AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://71801868699517"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Jablai AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://81776841634544"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Jika AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://97202103067853"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Alamak AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://94473221757378"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Asmalibrasi AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://74199774986973"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Malang Denai Bamimpi AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://89616614688192"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "33x AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://81349797197995"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Tabola Bale AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://125917413227206"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Berharap Tak Berpisah AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://126365569034876"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Pica Pica 2 AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://93608930595679"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Lantas AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://95398767669780"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "One In A Million x Jika AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://76264366072338"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        },
+        {
+          "SongName": "Laksmana Raja di Laut AMAPIANO EDIT",
+          "SoundIds": ["rbxassetid://119955757673049"],
+          "ImageId": "rbxassetid://109471366125",
+          "PlaybackSpeed": 0.5
+        }
+      ]
     }
   ]
 }
